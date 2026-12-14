@@ -1,0 +1,6 @@
+{
+  "name": "Influic — Creator Academy Studio",
+  "description": "We partner with top creators to build, launch, and scale studio-grade digital courses and learning ecosystems.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

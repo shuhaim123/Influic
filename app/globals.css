@@ -1,0 +1,89 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-display: var(--font-mulish), sans-serif;
+  --font-headline: var(--font-mulish), sans-serif;
+  --font-sans: var(--font-instrument), sans-serif;
+  --font-body: var(--font-instrument), sans-serif;
+  --font-mono: var(--font-spline-mono), monospace;
+
+  --color-electric-blue: #1146F5;
+  --color-cobalt-bright: #1D56FF;
+  --color-obsidian: #070B14;
+  --color-obsidian-card: #0D1324;
+  --color-obsidian-border: #1C243B;
+}
+
+@layer utilities {
+  .hero-glow {
+    background:
+      radial-gradient(ellipse 64% 88% at 14% 38%, rgba(28, 92, 255, 0.96) 0%, rgba(20, 74, 245, 0.72) 38%, rgba(10, 35, 130, 0.34) 62%, rgba(3, 5, 11, 0) 82%),
+      radial-gradient(ellipse 50% 60% at 32% 92%, rgba(18, 68, 235, 0.52) 0%, rgba(8, 28, 102, 0.22) 48%, rgba(3, 5, 11, 0) 76%),
+      linear-gradient(108deg, #1042EA 0%, #09268C 40%, #040B22 66%, #020307 100%);
+  }
+
+  .grid-surface-light {
+    background-color: #FBF8FF;
+    background-image:
+      linear-gradient(180deg, #E8EEFE 0px, #F4F6FF 72px, rgba(251, 248, 255, 0) 160px),
+      linear-gradient(to right, rgba(25, 27, 37, 0.04) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(25, 27, 37, 0.04) 1px, transparent 1px);
+    background-size: 100% 100%, 48px 48px, 48px 48px;
+  }
+
+  .faq-gradient-surface {
+    background-color: #E2E8F8;
+    background-image:
+      linear-gradient(to right, rgba(25, 27, 37, 0.045) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(25, 27, 37, 0.045) 1px, transparent 1px),
+      linear-gradient(
+        180deg,
+        #E2E8F8 0px,
+        rgba(251, 248, 255, 0.94) 88px,
+        rgba(251, 248, 255, 0.88) 38%,
+        rgba(72, 118, 255, 0.84) 64%,
+        #1144EA 84%,
+        #0D34C6 100%
+      );
+    background-size: 48px 48px, 48px 48px, 100% 100%;
+  }
+
+  .apply-gradient-surface {
+    background-color: #060911;
+    background-image:
+      linear-gradient(to right, rgba(255, 255, 255, 0.035) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(255, 255, 255, 0.035) 1px, transparent 1px),
+      linear-gradient(180deg, #060911 0%, #1B2A5E 52%, #E2E8F8 100%);
+    background-size: 48px 48px, 48px 48px, 100% 100%;
+  }
+
+  .footer-gradient-surface {
+    background: linear-gradient(
+      180deg,
+      #0D34C6 0%,
+      #09258C 26%,
+      #05113E 56%,
+      #020512 82%,
+      #010205 100%
+    );
+  }
+
+  .cta-cobalt-gradient {
+    background: linear-gradient(125deg, #1D56FF 0%, #1146F5 48%, #072285 100%);
+  }
+
+  .case-study-glow {
+    background: radial-gradient(ellipse 46% 52% at 28% 60%, rgba(17, 70, 245, 0.28) 0%, rgba(7, 17, 52, 0.25) 45%, rgba(4, 7, 15, 0) 75%), #04070F;
+  }
+
+  .process-glow {
+    background: radial-gradient(ellipse 52% 58% at 84% 38%, rgba(17, 70, 245, 0.2) 0%, rgba(7, 17, 52, 0.16) 45%, rgba(4, 7, 15, 0) 75%), #04070F;
+  }
+
+  .studio-glow {
+    background:
+      linear-gradient(180deg, rgba(3, 6, 15, 0) 72%, rgba(11, 22, 58, 0.72) 84%, rgba(92, 120, 204, 0.78) 94%, #E8EEFE 100%),
+      radial-gradient(ellipse 68% 58% at 60% 54%, rgba(17, 70, 245, 0.24) 0%, rgba(3, 6, 15, 0) 70%),
+      #03060F;
+  }
+}
